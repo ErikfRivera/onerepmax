@@ -1,6 +1,6 @@
-/** Brand and URL placeholders. Replace before launch — search the repo for "[" to find the rest. */
+/** Brand and URL. The domain is still a placeholder — search the repo for "[" to find the rest. */
 export const SITE = {
-  brand: '[Brand]',
+  brand: 'stronghealth', // lowercase wordmark; the logo splits it into strong + health
   name: 'One-Rep Max Calculator', // the tool's name: H1, schema, markdown, llms.txt
   url: 'https://example.com', // TODO: real domain (also set `site` in astro.config.mjs)
   path: '/', // calculator lives at the root for now
