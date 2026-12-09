@@ -36,7 +36,8 @@ button{cursor:pointer}
 
 /* hero */
 .logo{height:48px;display:flex;align-items:center}
-.logo span{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.04em;border:1.5px dashed var(--ink);padding:5px 9px;border-radius:6px}
+.logo a{display:inline-flex;align-items:center;min-height:44px;font-family:var(--display);font-stretch:92%;font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo a span{color:var(--accent-ink)}
 .proof{display:flex;align-items:center;gap:8px;font-size:12.5px;line-height:1.25;color:var(--body)}
 .proof b{color:color-mix(in srgb,var(--gold) 55%,var(--ink))}
 .faces{display:flex;flex-shrink:0}

@@ -74,8 +74,6 @@ scripts/og/                Share image template + generator (`npm run og:image` 
 
 Search the repo for `[` and `TODO`:
 - Domain: `astro.config.mjs` `site` and `src/data/site.ts` (robots.txt, llms.txt, canonical and schema read from there)
-- Brand name and logo (also shown in `og:site_name`, the citation block and the Organization schema node); then
-  add the brand to `scripts/og/og.html` and rerun `npm run og:image`
 - Users count in the proof row
 - Percentile data + source for the ranking (see PRD, "Comparison data")
 - Real testimonials
